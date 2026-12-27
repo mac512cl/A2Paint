@@ -1,9 +1,9 @@
-# A2Paint 1.1: User Guide
+# A2Paint 1.2: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 27, 2026.
 Code written with Claude.
 
-This is a short guide. The complete manual, `A2Paint-1.1-Manual.pdf`, comes with
+This is a short guide. The complete manual, `A2Paint-1.2-Manual.pdf`, comes with
 the disk images. OA is the Open Apple key (Command on a IIgs).
 
 ## Installation

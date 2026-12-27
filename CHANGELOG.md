@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2 – 2026-12-27
+
+- Changed: the drawing window now uses all the space between the tools and the edge of the screen. The two white strips at its left and right are gone, and only a thin line separates it from the tools. It shows 490 by 132 dots (476 before).
+- Changed: the About window has the version at the bottom, as in A2Works.
+- Fixed: a small gap in the frame below the line widths.
+
 ## v1.1 – 2026-12-27
 
 - New: scroll bars at the right of the picture and below it, with arrows, a track and a thumb that you can drag. They also work in FatBits. The window shows a little less of the picture to make room for them: 476 by 132 dots.
