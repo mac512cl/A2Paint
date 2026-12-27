@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.1 – 2026-12-27
+
+- New: scroll bars at the right of the picture and below it, with arrows, a track and a thumb that you can drag. They also work in FatBits. The window shows a little less of the picture to make room for them: 476 by 132 dots.
+- Fixed: the pointer disappeared outside the drawing area, over the tools, the menus and the patterns.
+- Fixed: at the right edge of a picture of 560 dots, FatBits now shows where the paper ends.
+
 ## v1.0 – 2026-12-27
 
 The first version.

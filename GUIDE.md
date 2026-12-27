@@ -1,9 +1,9 @@
-# A2Paint 1.0: User Guide
+# A2Paint 1.1: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 27, 2026.
 Code written with Claude.
 
-This is a short guide. The complete manual, `A2Paint-1.0-Manual.pdf`, comes with
+This is a short guide. The complete manual, `A2Paint-1.1-Manual.pdf`, comes with
 the disk images. OA is the Open Apple key (Command on a IIgs).
 
 ## Installation
@@ -43,6 +43,7 @@ To see a finished picture, press OA-O and open the folder SAMPLES.
 | Line | Eraser |
 | Empty rectangle, rounded rectangle, oval, free shape, polygon | The same, filled with the pattern |
 
+- Scroll bars, the hand or the arrow keys: move over the paper.
 - Shift or OA: straight lines, squares and circles. On a IIc, use OA.
 - Option (Solid Apple) and drag a selection: moves a copy.
 - Polygon: click on the corners, and twice at the end.

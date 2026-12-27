@@ -18,7 +18,7 @@ Every version is on the [Releases](../../releases) page, with what changed in it
 - **Draw** with twenty tools: brush, pencil, spray can, paint bucket, lines, shapes that are empty or filled, polygons and an eraser. There are 38 patterns, which you can change, and 24 brush shapes.
 - **Select** with a lasso or a rectangle, and move, copy, turn over, rotate, invert or trace the edges. Undo takes back the last step.
 - **Write** in 6 fonts, 3 sizes and with bold, italic, underline, outline and shadow.
-- **Work with precision** with FatBits, a grid, mirrors and Show Page.
+- **Work with precision** with FatBits, a grid, mirrors, scroll bars and Show Page.
 - **MacPaint files**: A2Paint opens and saves them, so pictures can travel between the Apple II and the Macintosh. It also opens and exports pictures in high and double high resolution.
 - **Print** on an ImageWriter or an Epson-compatible printer.
 
@@ -45,7 +45,7 @@ A2Paint uses RamWorks-compatible memory cards in the IIe and IIc, and the extra 
 
 ## Status
 
-This is the first version. A2Paint has been tested in emulators of the IIe (enhanced and not enhanced), of the IIe with RamWorks, and of the IIgs, and with the mouse of an emulated IIc. It has not yet been tested on a real Apple II, or with a real printer. Work on copies of your pictures. Suggestions and error reports are welcome in [Issues](../../issues).
+A2Paint has been tested in emulators of the IIe (enhanced and not enhanced), of the IIe with RamWorks, and of the IIgs, and with the mouse of an emulated IIc. It has not yet been tested on a real Apple II, or with a real printer. Work on copies of your pictures. Suggestions and error reports are welcome in [Issues](../../issues).
 
 ## More
 
