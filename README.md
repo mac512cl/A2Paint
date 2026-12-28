@@ -15,9 +15,9 @@ Every version is on the [Releases](../../releases) page, with what changed in it
 
 ## What it does
 
-- **Draw** with twenty tools: brush, pencil, spray can, paint bucket, lines, shapes that are empty or filled, polygons and an eraser. There are 38 patterns, which you can change, and 24 brush shapes.
+- **Draw** with twenty tools: brush, pencil, spray can, paint bucket, lines, shapes that are empty or filled, polygons and an eraser. There are 38 patterns, which you can change, and the 32 brush shapes of MacPaint.
 - **Select** with a lasso or a rectangle, and move, copy, turn over, rotate, invert or trace the edges. Undo takes back the last step.
-- **Write** in 6 fonts, 3 sizes and with bold, italic, underline, outline and shadow.
+- **Write** in 10 fonts, 3 sizes and with bold, italic, underline, outline and shadow.
 - **Work with precision** with FatBits, a grid, mirrors, scroll bars and Show Page.
 - **MacPaint files**: A2Paint opens and saves them, so pictures can travel between the Apple II and the Macintosh. It also opens and exports pictures in high and double high resolution.
 - **Print** on an ImageWriter or an Epson-compatible printer.
@@ -34,7 +34,7 @@ Every version is on the [Releases](../../releases) page, with what changed in it
 - A mouse.
 - An 800K drive, a hard disk, a card that holds disk images, or one 5.25-inch drive.
 
-A2Paint uses RamWorks-compatible memory cards in the IIe and IIc, and the extra memory of the IIgs, for a complete page of 576 by 720 dots. With 128K, a picture is one screen of 560 by 192 dots.
+A2Paint uses RamWorks-compatible memory cards in the IIe and IIc, and the extra memory of the IIgs, for a complete page of 576 by 720 dots. With 128K, a picture is one screen of 560 by 192 or 280 by 192 dots.
 
 | Disk image | Contents |
 | --- | --- |
@@ -60,6 +60,7 @@ The disk images also contain software by others, which these terms do not cover:
 
 - The graphical toolkit and, on the disks with DeskTop in their name, the DeskTop programs, from the [Apple II DeskTop](https://github.com/a2stuff/a2d) project.
 - The fonts Fairfax, Magdalena, McMillen, Mischke and Monterey of Kreative Software, which come with that project.
+- The fonts Athens, New York, Toronto and Venice of MousePaint, by Apple.
 - ProDOS 8, which is based on Apple's ProDOS, and Apple's BASIC.SYSTEM.
 
 Apple, Macintosh, MacPaint and ImageWriter are trademarks of their owners. A2Paint is not related to them.

@@ -13,4 +13,5 @@ responsible for any loss of data or other damage that comes from their use.
 These terms do not cover the software by others in the disk images: the
 toolkit and programs of the Apple II DeskTop project
 (https://github.com/a2stuff/a2d), the fonts of Kreative Software that come
-with it, ProDOS 8 and BASIC.SYSTEM. They belong to their authors.
+with it, the fonts Athens, New York, Toronto and Venice of MousePaint (Apple
+Computer, Inc.), ProDOS 8 and BASIC.SYSTEM. They belong to their authors.

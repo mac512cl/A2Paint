@@ -1,5 +1,28 @@
 # Changelog
 
+## v1.3 – 2026-12-28
+
+- New: the window New has a list with five sizes of paper: 560 by 192, 280 by 192, 512 by 342 (the screen of the first Macintosh), 576 by 360 and 576 by 720 dots. With 128K the first two fit; the others show a message.
+- Changed: the program always starts with a paper of 560 by 192 dots. With extra memory it was 576 by 360.
+- New: on a paper of 280 by 192, every dot is two of the narrow ones wide, and Save writes an 8K high resolution picture. Such pictures now open like this too.
+
+- Changed: the scroll bars of the drawing window now look exactly like those of A2Works. The seams in the gray of the old ones are gone.
+- New: four more fonts, Athens, New York, Toronto and Venice. They are the ones of MousePaint.
+- Changed: the icons of the tools are drawn again, much closer to those of MacPaint.
+- New: Brush Shape has the 32 brushes of MacPaint, dot for dot, up to 16 rows high.
+- Changed: lines and borders are 1, 2, 4 and 8 rows thick, as in MacPaint. The thinnest one is a single dot.
+- Fixed: the thickness at the bottom left now also changes the size of the brush. With the thinnest line the brush paints single dots.
+- Changed: the paint bucket paints with the pattern at once. Before, the area went black first.
+- Fixed: in areas that already had a pattern, the paint bucket could leave parts without paint.
+- Fixed: the outline of a wide, thin oval or rounded rectangle could have small holes, and the paint ran out.
+- Changed: every list starts with its first line chosen.
+- Changed: thick lines and brushes are drawn faster when they go more across than down.
+- Changed: the pointer is the arrow with all the tools that draw or select, and they work at its tip. The hand and text keep their own, and the eraser is a box.
+- Fixed: a fast stroke with a thick brush, and any shape, now goes on to the place where you let go of the button.
+- Fixed: with 128K, when there was no memory left to rotate a selection, its outline could stay in the window until it was drawn again.
+- Changed: the bar below is thinner, and the window shows four more rows: 490 by 136 dots.
+- Changed: the gray lines around the patterns are gone too. A thin white line separates them from the window.
+
 ## v1.2 – 2026-12-27
 
 - Changed: the drawing window now uses all the space between the tools and the edge of the screen. The two white strips at its left and right are gone, and only a thin line separates it from the tools. It shows 490 by 132 dots (476 before).

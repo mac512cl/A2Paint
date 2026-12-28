@@ -1,9 +1,9 @@
-# A2Paint 1.2: User Guide
+# A2Paint 1.3: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 27, 2026.
 Code written with Claude.
 
-This is a short guide. The complete manual, `A2Paint-1.2-Manual.pdf`, comes with
+This is a short guide. The complete manual, `A2Paint-1.3-Manual.pdf`, comes with
 the disk images. OA is the Open Apple key (Command on a IIgs).
 
 ## Installation
@@ -67,9 +67,12 @@ To see a finished picture, press OA-O and open the folder SAMPLES.
 
 | Kind | Open | Write |
 |---|---|---|
-| MacPaint (576 by 720), also in MacBinary | Yes | Save, Export |
-| Double high resolution (560 by 192, 16K) | Yes | Save with 128K, Export |
-| High resolution (280 by 192, 8K) | Yes | Export |
+| MacPaint (576 by 720), also in MacBinary | Yes | Save for paper of 512 or 576 dots, Export |
+| Double high resolution (560 by 192, 16K) | Yes | Save for paper of 560 dots, Export |
+| High resolution (280 by 192, 8K) | Yes | Save for paper of 280 dots, Export |
+
+New shows a list with the sizes of the paper. The sizes of 512 by 342 and
+larger need extra memory; with 128K, choose 560 by 192 or 280 by 192.
 
 When A2Paint opens a picture from a Macintosh, it asks for the right proportions
 or every dot. The dots of the Apple II are twice as high as those of the
